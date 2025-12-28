@@ -2,7 +2,7 @@
 
 EXECUTAVEL="navier_gen"
 CODIGO_FONTE="navier_gen.cpp"
-SCRIPT_PYTHON="plot_fluido.py"
+SCRIPT_PYTHON="fluido.py"
 DADOS="fluido_output.csv"
 
 VERDE='\033[0;32m'

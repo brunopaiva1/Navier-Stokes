@@ -1,7 +1,7 @@
 CXX = g++
 CXXFLAGS = -O3 -Wall -std=c++17
 TARGET = navier_gen
-SRC = navier.cpp
+SRC = navier_gen.cpp
 DATA_FILE = fluido_output.csv
 PYTHON_SCRIPT = fluido.py
 
